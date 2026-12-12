@@ -21,6 +21,17 @@
     - gaetan@glepage.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: sandbox-runtime
+  visiblename: sandbox-runtime
+  version: 0.0.83
+  origversion: null
+  status: newest
+  summary: Lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container
+  maintainers:
+    - gaetan@glepage.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: sandbox-runtime
   visiblename: sandbox-runtime
