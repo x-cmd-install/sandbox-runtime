@@ -14,11 +14,11 @@ x install sandbox-runtime
 
 ## Code insight
 
-Total: **127,952** lines of code across **245** files in the top 5 languages.
+Total: **128,888** lines of code across **247** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 88,497 | 17,382 | 7,959 | 200 |
+| TypeScript | 89,433 | 17,440 | 7,999 | 202 |
 | Rust | 27,590 | 1,221 | 1,137 | 29 |
 | Json | 5,101 | 0 | 4 | 5 |
 | PowerShell | 4,588 | 883 | 236 | 9 |
@@ -31,27 +31,27 @@ Total: **127,952** lines of code across **245** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.0.83` (2026-11-13)
-- **Last commit**: 2026-12-16
+- **Latest**: `v0.0.84` (2026-12-18)
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 7,572 · **Forks**: 703 · **Open issues**: 237 · **Contributors**: 43
+- **Stars**: 7,586 · **Forks**: 705 · **Open issues**: 237 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 370 · **Open PRs**: 196 · **Closed issues**: 43 · **Open issues**: 194 · **Commits**: 904
+- **Releases**: 47 · **Merged PRs**: 372 · **Open PRs**: 196 · **Closed issues**: 43 · **Open issues**: 194 · **Commits**: 907
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 27 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 46 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 46 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 28 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 47 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for sandbox-runtime lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:55:33Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:19:17Z._
