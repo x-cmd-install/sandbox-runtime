@@ -14,11 +14,11 @@ x install sandbox-runtime
 
 ## Code insight
 
-Total: **128,888** lines of code across **247** files in the top 5 languages.
+Total: **128,948** lines of code across **247** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 89,433 | 17,440 | 7,999 | 202 |
+| TypeScript | 89,493 | 17,441 | 8,000 | 202 |
 | Rust | 27,590 | 1,221 | 1,137 | 29 |
 | Json | 5,101 | 0 | 4 | 5 |
 | PowerShell | 4,588 | 883 | 236 | 9 |
@@ -32,26 +32,26 @@ Total: **128,888** lines of code across **247** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.84` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
-- **Stars**: 7,631 · **Forks**: 708 · **Open issues**: 241 · **Contributors**: 44
+- **Stars**: 7,650 · **Forks**: 712 · **Open issues**: 241 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 372 · **Open PRs**: 201 · **Closed issues**: 45 · **Open issues**: 196 · **Commits**: 907
+- **Releases**: 47 · **Merged PRs**: 373 · **Open PRs**: 212 · **Closed issues**: 45 · **Open issues**: 196 · **Commits**: 908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 24 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 47 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 47 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 47 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for sandbox-runtime lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:35:01Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:33:42Z._
