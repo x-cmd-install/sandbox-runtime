@@ -43,3 +43,15 @@
     - gaetan@glepage.com
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: sandbox-runtime
+  binname: sandbox-runtime
+  visiblename: sandbox-runtime
+  version: 0.0.83
+  origversion: 0.0.83-1
+  status: newest
+  summary: Tool for enforcing filesystem and network restrictions on arbitrary processes
+  maintainers:
+    - friedev@aur
+  licenses:
+    - Apache-2.0
