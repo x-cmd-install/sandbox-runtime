@@ -4,7 +4,7 @@
   visiblename: sandbox-runtime
   version: 0.0.83
   origversion: 0.0.83-1
-  status: newest
+  status: outdated
   summary: Tool for enforcing filesystem and network restrictions on arbitrary processes
   maintainers:
     - friedev@aur
@@ -26,7 +26,7 @@
   visiblename: sandbox-runtime
   version: 0.0.83
   origversion: null
-  status: newest
+  status: outdated
   summary: Lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container
   maintainers:
     - gaetan@glepage.com
@@ -35,7 +35,7 @@
 - repo: nix_unstable
   srcname: sandbox-runtime
   visiblename: sandbox-runtime
-  version: 0.0.83
+  version: 0.0.84
   origversion: null
   status: newest
   summary: Lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container
@@ -49,7 +49,7 @@
   visiblename: sandbox-runtime
   version: 0.0.83
   origversion: 0.0.83-1
-  status: newest
+  status: outdated
   summary: Tool for enforcing filesystem and network restrictions on arbitrary processes
   maintainers:
     - friedev@aur
