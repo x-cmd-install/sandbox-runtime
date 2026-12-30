@@ -36,22 +36,22 @@ Total: **128,948** lines of code across **247** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,684 · **Forks**: 778 · **Open issues**: 246 · **Contributors**: 44
+- **Stars**: 8,781 · **Forks**: 783 · **Open issues**: 247 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 373 · **Open PRs**: 238 · **Closed issues**: 45 · **Open issues**: 201 · **Commits**: 908
+- **Releases**: 47 · **Merged PRs**: 373 · **Open PRs**: 241 · **Closed issues**: 45 · **Open issues**: 202 · **Commits**: 908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 21 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 47 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 47 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 21 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 47 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for sandbox-runtime lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:44:36Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:23:12Z._
